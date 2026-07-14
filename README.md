@@ -22,8 +22,8 @@ tests/manual-test-cases.md             兼容性手工测试矩阵
 
 ## 项目地址
 
-- GitHub：`https://github.com/wukongai/git-workflow-skill`
-- Gitee：`https://gitee.com/teacherai/git-workflow-skill`
+- GitHub：[wukongai/git-workflow-skill](https://github.com/wukongai/git-workflow-skill)
+- Gitee：[teacherai/git-workflow-skill](https://gitee.com/teacherai/git-workflow-skill)
 
 ## Codex 安装
 
@@ -44,6 +44,12 @@ $skill-installer 请从 https://github.com/wukongai/git-workflow-skill 安装 sk
 git clone https://github.com/wukongai/git-workflow-skill.git
 mkdir -p ~/.claude/skills/git-workflow
 cp -R git-workflow-skill/skills/git-workflow/. ~/.claude/skills/git-workflow/
+```
+
+国内网络也可以从 Gitee 镜像下载：
+
+```bash
+git clone https://gitee.com/teacherai/git-workflow-skill.git
 ```
 
 项目级安装时，把目标改为 `<project>/.claude/skills/git-workflow/`。
