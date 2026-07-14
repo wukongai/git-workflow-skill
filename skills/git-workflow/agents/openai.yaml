@@ -1,0 +1,7 @@
+interface:
+  display_name: "Git Workflow"
+  short_description: "安全完成 Git 开工、提交、同步与误改恢复"
+  default_prompt: "Use $git-workflow to inspect this repository first and stop before any commit, push, or destructive recovery action."
+
+policy:
+  allow_implicit_invocation: true
